@@ -11,7 +11,7 @@
 ### View Modules
 * [[Order board]]
 
-### Information Architecture
+### [[Information Architecture]]
 * [[Market Engine]]
 * [[Are.na CMS]]
 * [[Middleware]]
