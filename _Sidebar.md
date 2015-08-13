@@ -1,7 +1,5 @@
-### Home
-* [[Installing clients]]
-
-### [[Information Architecture]]
+### [[Home]]
+### Information Architecture
 * [[Market Engine]]
 * [[Are.na CMS]]
 * [[Middleware]]
