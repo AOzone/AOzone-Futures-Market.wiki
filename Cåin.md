@@ -1,0 +1,1 @@
+Cåin (pron. "coin") is the internal currency of the _Åzone Futures Market_.
