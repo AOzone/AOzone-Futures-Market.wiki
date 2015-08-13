@@ -2,6 +2,7 @@
 
 ### Logic
 * [[Futures Contracts]]
+* [[Transactions]]
 * [[Information]]
 * [[Cåin]]
 * [[Investing]]
