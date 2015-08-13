@@ -8,4 +8,4 @@
 ### View Modules
 * [[Order board]]
 
-### API
+### Public API
