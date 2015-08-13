@@ -3,7 +3,6 @@
 ### Logic
 * [[Futures Contracts]]
 * [[Transactions and Information Feed]]
-* [[Transaction Triggers]]
 * [[Cåin]]
 * [[Investing]]
 * [[Market Making]]
