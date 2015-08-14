@@ -11,3 +11,4 @@ The Contract and Index Cards list all the relevant information about a particula
 * daily low
 * percent change from previous day close
 * chart of price history
+* volume
