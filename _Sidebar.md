@@ -1,6 +1,6 @@
 ### [[Home]]
 
-### Logic
+### Elements
 * [[Futures Contracts]]
 * [[Transactions and Information Feed]]
 * [[Cåin]]
