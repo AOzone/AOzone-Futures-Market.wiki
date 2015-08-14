@@ -26,10 +26,6 @@
 * [[Terminal]]
 * [[Exhibition]]
 
-### Models
-* [[User Model]]
-* ???
-
 ### Information Architecture
 * [[Market Engine]]
 * [[Are.na CMS]]
