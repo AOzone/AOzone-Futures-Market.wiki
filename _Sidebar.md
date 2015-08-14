@@ -11,7 +11,7 @@
 
 ### View Templates
 * [[Leader Board]]
-* [[Quote Board]]
+* [[Quotation Board]]
 * [[Order Book]]
 * [[Contract Card]]
 * [[Contract Chart]]
