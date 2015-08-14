@@ -1,0 +1,1 @@
+The Frontend provides a series of view modules that can be composed into displays for general public online viewers, logged in online users, and the Åzone Terminal installations.
