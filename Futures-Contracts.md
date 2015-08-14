@@ -1,4 +1,4 @@
-The fundamental element of the _Åzone Futures Market_ are the futures contracts.
+The fundamental element of the _Åzone Futures Market_ are the futures contracts. They can be found in the [futures.json](https://github.com/AOzone/AOzone-Futures-Market/blob/master/lib/futures.json) file.
 
 ### Traditional Futures Contracts
 A Traditional futures contract is pegged to an underlying hard asset, such as gold. The contract is a derivative of that asset in the form of a promise to buy that asset at a particular future date for a specific price. Depending on speculation around what the actual market price will be on the future date determines the market price of the futures contract at any point before that date.
