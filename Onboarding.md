@@ -1,0 +1,1 @@
+User signup will be a sequential process of making a trade, steered with tool tips.
