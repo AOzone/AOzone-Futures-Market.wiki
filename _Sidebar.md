@@ -17,11 +17,10 @@
 * [[Contract and Index Charts]]
 
 ### Views
-* [[Overview]]
+* [[Terminal]]
 * [[Static Pages]]
 * [[Onboarding]]
 * [[User Portfolio]]
-* [[Terminal]]
 * [[Exhibition]]
 
 ### Information Architecture
