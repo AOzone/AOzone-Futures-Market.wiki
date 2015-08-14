@@ -23,13 +23,13 @@ Physical installations of the _Åzone Terminal_, a multi-screen interactive envi
 Signing up for the market is free and open to the public. A finite amount of the internal currency, `cåin`, will be distributed to begin investing. Playing the market will allow investors to increase their portfolio over time.
 
 #### Architects
-A group of market architects will build the market, determine the contracts, feed the information feed, and design the indices. Investors can advance to this level by displaying acumen in the market. Advisers are listed in the [contributors.json](https://github.com/AOzone/AOzone-Futures-Market/blob/master/contributors.json) file.
+A selected group of collaborators will architect the market, designing and building the infrastructure and protocol, determining and issuing the contracts and indices, and feeding the information stream. Investors may be invited to this level by displaying acumen in the market. Architects are listed in the [architects.json](https://github.com/AOzone/AOzone-Futures-Market/blob/master/architects.json) file.
 
 ##### Market Engine
-@dochugo is building the market engine that will create the market pricing algorithm.
+@dochugo is developing the Market Engine that will create the market pricing algorithm.
 
 ##### Platform
-@broskoski, co-founder of [Are.na](https://www.are.na), is developing the backend on top of the Are.na API to integrate with the existing community and content structure.
+@broskoski, co-founder of [Are.na](https://www.are.na), is developing the Middleware and Frontend on top of the Are.na API to integrate with the existing community and content structure.
 
 ##### Design
 Marco Ferrari of [Folder Studio](http://www.studiofolder.it) is leading the design.
@@ -38,4 +38,4 @@ Marco Ferrari of [Folder Studio](http://www.studiofolder.it) is leading the desi
 Guggenheim curatorial staff led by @troyth with @admendelsohn will oversee a group to curate the futures contracts, information feed, and index design.
 
 #### Initiator
-Åzone is a project of Architecture and Digital Initiatives at the [Guggenheim](http://www.guggenheim.org), led by @troyth with @admendelsohn.
+Åzone is a project of Architecture and Digital Initiatives at the [Guggenheim](http://www.guggenheim.org).
