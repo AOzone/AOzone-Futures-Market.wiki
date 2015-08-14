@@ -1,4 +1,4 @@
-A Contract Chart illustrates the price history of a futures contract.
+The Contract and Index Charts illustrate the price history of a futures contract or an index.
 
 ### Components
 * name
