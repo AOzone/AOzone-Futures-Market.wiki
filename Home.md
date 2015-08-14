@@ -32,7 +32,7 @@ A group of market architects will build the market, determine the contracts, fee
 @broskoski, co-founder of [Are.na](https://www.are.na), is developing the backend on top of the Are.na API to integrate with the existing community and content structure.
 
 ##### Design
-Marco Ferrari of [Folder Studio](studiofolder.it) is leading the design.
+Marco Ferrari of [Folder Studio](http://www.studiofolder.it) is leading the design.
 
 ##### Curatorial
 Guggenheim curatorial staff led by @troyth with @admendelsohn will oversee a group to curate the futures contracts, information feed, and index design.
