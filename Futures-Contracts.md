@@ -10,7 +10,7 @@ The _Åzone Futures Market_ takes inspiration from a traditional futures market 
 The _Åzone Futures Market_ is a market of contracts on future events, similar to the types of predictions traded on a prediction market, but without a given target date. As such, what is being traded is not the future price of an underlying asset, but a predicted future whose value is determined purely by the market.
 
 ### Types of Futures
-Market advisers will select futures to enter into the market that are the potential results of the emergence of new technologies that are bringing foreign dynamics into the realm of physical space. Self-driving cars, artificial superintelligence, eResidency and 3D printed organs are examples of the types of technologies that would allow for new dynamics to form in the physical world. The futures traded on the market would employ these technologies to effect new social and psychic conditions that investors would decide if they want to invest in or not.
+Market architects will select futures to enter into the market that are the potential results of the emergence of new technologies that are bringing foreign dynamics into the realm of physical space. Self-driving cars, artificial superintelligence, eResidency and 3D printed organs are examples of the types of technologies that would allow for new dynamics to form in the physical world. The futures traded on the market would employ these technologies to effect new social and psychic conditions that investors would decide if they want to invest in or not.
 
-### New Futures
-Over time, new futures will enter the market via consensus by the market advisers. Futures that have either come to pass or are otherwise no longer relevant to the market may be retired and archived.
+### Issuance of New Futures
+Over time, new futures will be issued on the market via consensus by the market architects. Futures that have either come to pass or are otherwise no longer relevant to the market may be retired and archived.
