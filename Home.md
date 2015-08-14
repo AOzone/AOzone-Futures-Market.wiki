@@ -23,16 +23,19 @@ Physical installations of the _Åzone Terminal_, a multi-screen interactive envi
 Signing up for the market is free and open to the public. A finite amount of the internal currency, `cåin`, will be distributed to begin investing. Playing the market will allow investors to increase their portfolio over time.
 
 #### Architects
-A group of market architects will create the contracts, feed the information stream, and design the indices. Investors can advance to this level by displaying acumen in the market. Advisers are listed in the [contributors.json](https://github.com/AOzone/AOzone-Futures-Market/blob/master/contributors.json) file.
+A group of market architects will build the market, determine the contracts, feed the information feed, and design the indices. Investors can advance to this level by displaying acumen in the market. Advisers are listed in the [contributors.json](https://github.com/AOzone/AOzone-Futures-Market/blob/master/contributors.json) file.
 
-#### Market Engine
+##### Market Engine
 @dochugo is building the market engine that will create the market pricing algorithm.
 
-#### Design
-Marco Ferrari of [Folder Studio](studiofolder.it) is leading the design.
-
-#### Platform
+##### Platform
 @broskoski, co-founder of [Are.na](https://www.are.na), is developing the backend on top of the Are.na API to integrate with the existing community and content structure.
 
+##### Design
+Marco Ferrari of [Folder Studio](studiofolder.it) is leading the design.
+
+##### Curatorial
+Guggenheim curatorial staff led by @troyth with @admendelsohn will oversee a group to curate the futures contracts, information feed, and index design.
+
 #### Initiator
-The Åzone project is driven by Architecture and Digital Initiatives at the [Guggenheim](http://www.guggenheim.org), led by @troyth with @admendelsohn.
+Åzone is a project of Architecture and Digital Initiatives at the [Guggenheim](http://www.guggenheim.org), led by @troyth with @admendelsohn.
