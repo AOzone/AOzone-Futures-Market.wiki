@@ -1,11 +1,11 @@
 ### [[Home]]
 
 ### Elements
+* [[Cåin]]
 * [[Futures Contracts]]
+* [[Portfolios]]
 * [[Information Feed]]
 * [[Transactions and Triggers]]
-* [[Cåin]]
-* [[Portfolios]]
 * [[Price Discovery]]
 * [[Indicies]]
 
