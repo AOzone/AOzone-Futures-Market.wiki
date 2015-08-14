@@ -8,8 +8,11 @@
 * [[Market Making]]
 * [[Indicies]]
 
-### View Modules
+### View Templates
 * [[Leaderboard]]
+
+
+### Views
 * [[Quote board]]
 * [[Order Book]]
 * [[Contract Cards]]
@@ -18,6 +21,10 @@
 * [[Index Cards]]
 * [[Portfolio]]
 * [[Signup]]
+
+### Models
+* [[User Model]]
+* 
 
 ### [[Information Architecture]]
 * [[Market Engine]]
