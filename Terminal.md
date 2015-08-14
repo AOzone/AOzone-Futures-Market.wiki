@@ -1,4 +1,4 @@
-The _Åzone Terminal_ is an overview of all aspects of the market.
+The _Åzone Terminal_ is an overview of all aspects of the market. This is the web app homepage for authenticated and unauthenticated users.
 
 ### Unauthenticated View
 * leader board (top 10)
