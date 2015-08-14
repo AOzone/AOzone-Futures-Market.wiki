@@ -5,7 +5,7 @@
 * [[Transactions and Information Feed]]
 * [[Cåin]]
 * [[Portfolios]]
-* [[Market Making]]
+* [[Price Discovery]]
 * [[Indicies]]
 
 ### View Templates
