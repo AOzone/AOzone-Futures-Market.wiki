@@ -13,10 +13,8 @@
 * [[Leader Board]]
 * [[Quotation Board]]
 * [[Order Book]]
-* [[Contract Card]]
-* [[Contract Chart]]
-* [[Index Chart]]
-* [[Index Card]]
+* [[Contract and Index Cards]]
+* [[Contract and Index Charts]]
 
 ### Views
 * [[Overview]]
