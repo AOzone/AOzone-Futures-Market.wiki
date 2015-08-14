@@ -2,8 +2,8 @@
 
 ### Elements
 * [[Futures Contracts]]
-* [[Transactions and Triggers]]
 * [[Information Feed]]
+* [[Transactions and Triggers]]
 * [[Cåin]]
 * [[Portfolios]]
 * [[Price Discovery]]
