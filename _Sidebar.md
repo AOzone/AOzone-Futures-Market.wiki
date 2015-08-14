@@ -30,7 +30,7 @@
 * [[User Model]]
 * ???
 
-### [[Information Architecture]]
+### Information Architecture
 * [[Market Engine]]
 * [[Are.na CMS]]
 * [[Middleware]]
