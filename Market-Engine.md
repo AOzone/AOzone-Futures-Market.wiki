@@ -1,0 +1,1 @@
+The Market Engine is the algorithmic kernel that determines market prices for each futures contract. It stores the entire order book–a list of all trades–and tracks the price of each contract and its current bid-ask spread. It's API inputs trades (buy and sell of a specific contract at a specific strike price) and outputs contract quotes and price histories.
