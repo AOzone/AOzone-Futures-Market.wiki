@@ -7,3 +7,4 @@ The Quotation Board shows all futures contracts and their current vital informat
 * daily high
 * daily low
 * daily percent change
+* volume
