@@ -4,7 +4,7 @@
 * [[Futures Contracts]]
 * [[Transactions and Information Feed]]
 * [[Cåin]]
-* [[Portfolio]]
+* [[Portfolios]]
 * [[Market Making]]
 * [[Indicies]]
 
