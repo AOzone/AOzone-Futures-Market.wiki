@@ -1,0 +1,1 @@
+![Kernel Schema](https://raw.githubusercontent.com/AOzone/AOzone-Futures-Market/master/design/IA/kernel-schema.png)
