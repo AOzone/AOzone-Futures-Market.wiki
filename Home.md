@@ -1,10 +1,10 @@
 ### What?
-The Åzone Futures Market is a didactic machine for structuring a general public discourse on the effects of new technologies through a simulated futures investment market.
+The _Åzone Futures Market_ is a didactic machine for structuring a public discourse on the effects of new technologies through a simulated investment market.
 
 ### Why?
-Many new technologies today–digital, for example–increasingly introduce new logics into our world. They are not only different, they operate according to a different dynamics: their rules emerge over time, rather than pre-exist, awaiting discovery. As these technologies seep from the confines of localized environments into our physical world, they bring this new dynamic with them, as well as its emergent uncertainty. This collision is already having fundamental effects on contemporary life at all levels, social and psychic, political and cultural.
+Many new technologies today increasingly introduce new logics into our world. They are not only different, they operate according to a different dynamics: their rules emerge over time, rather than pre-exist, awaiting discovery. As these technologies seep into our physical world, into physical objects, environments and subjectivities, they bring this new dynamic with them, as well as its emergent uncertainty. This collision is already having fundamental effects on contemporary life at all levels, social and psychic, political and cultural.
 
-The Åzone Project is an attempt to design and build infrastructure for making sense of these effects as they emerge by creating a platform for interacting with the potential futures they project in a similarly emergent medium.
+The _Åzone Futures Market_ is an attempt to make sense of these effects as they emerge by creating a discursive platform that is similarly emergent.
 
 ### How?
 Unlike direct discursive forms, such as writing, the market format allows for a mix of direct and emergent behavior. While all participants take the form of investor, their moves will be partly driven by authentic desires and partly by responding to internal market dynamics. While some purchases will reflect futures that the investor is genuinely interested in materializing, others may be a result of pure market speculation. As such, this discursive form simulates the dynamics it is designed to investigate.
