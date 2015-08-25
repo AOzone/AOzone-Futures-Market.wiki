@@ -38,4 +38,4 @@ Marco Ferrari of [Folder Studio](http://www.studiofolder.it) is leading the desi
 Guggenheim curatorial staff led by @troyth with @admendelsohn will oversee a group to curate the futures contracts, information feed, and index design.
 
 #### Initiator
-Åzone is a project led by Architecture and Digital Initiatives at the [Guggenheim](http://www.guggenheim.org) with a group of collaborators.
+Åzone is a project led by Architecture and Digital Initiatives at the [Guggenheim](http://www.guggenheim.org) with a group of collaborators. The concept initiated during the May 2015 Åland Retreat in the middle of the Baltic Sea.
