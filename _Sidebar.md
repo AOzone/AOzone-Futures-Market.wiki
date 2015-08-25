@@ -2,7 +2,7 @@
 
 ### Elements
 * [[Cåin]]
-* [[Futures Contracts]]
+* [[Futures]]
 * [[Portfolios]]
 * [[Information Feed]]
 * [[Transactions and Triggers]]
