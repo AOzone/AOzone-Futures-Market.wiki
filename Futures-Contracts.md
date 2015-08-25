@@ -1,4 +1,4 @@
-The fundamental element of the _Åzone Futures Market_ are the futures. A preliminary list can be found in the [futures.json](https://github.com/AOzone/AOzone-Futures-Market/blob/master/lib/futures.json) file.
+The fundamental element of the _Åzone Futures Market_ are the futures. A preliminary list can be found in the [futures.json](https://github.com/AOzone/AOzone-Futures-Market/blob/master/lib/futures.json) file, and a preliminary list of categories from which these futures will be developed can be found in the [futures.md](https://github.com/AOzone/AOzone-Futures-Market/blob/master/lib/futures.md) file.
 
 ### Futures
 The Åzone Futures are not futures contracts, but can rather be thought of as future assets, commodities that don't currently exist but could in the future. The purpose of the _Åzone Futures Market_ is to develop a small group of such assets that are high-impact and high-enthusiasm, but not necessarily high-probability. These are futures that are driving contemporary discourse, that are affecting decisions being made today, despite the fact that they may never materialize, because if they do they will produce profound effects.
