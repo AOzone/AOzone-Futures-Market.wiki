@@ -2,7 +2,7 @@
 The Åzone Futures Market is a didactic machine for structuring a general public discourse on the effects of new technologies through a simulated futures investment market.
 
 ### Why?
-Many new technologies today–digital, for example–increasingly introduce new logics into our world. They are not only different, they operate according to a different dynamics: their rules emerge over time, rather than pre-exist, awaiting discovery. As these technologies seep from the confines of digital environments into our physical world, they bring this new dynamic with them, as well as its emergent uncertainty. This collision is already having fundamental effects on contemporary life at all levels, social and psychic, political and cultural.
+Many new technologies today–digital, for example–increasingly introduce new logics into our world. They are not only different, they operate according to a different dynamics: their rules emerge over time, rather than pre-exist, awaiting discovery. As these technologies seep from the confines of localized environments into our physical world, they bring this new dynamic with them, as well as its emergent uncertainty. This collision is already having fundamental effects on contemporary life at all levels, social and psychic, political and cultural.
 
 The Åzone Project is an attempt to design and build infrastructure for making sense of these effects as they emerge. Which ones do we collectively wish to embrace? Which do we fear? What are the value systems and beliefs that inform these decisions? What are the predictions that inform these ideologies? And what are the appropriate venues, formats and protocols for this discussion to take place on a planetary scale?
 
