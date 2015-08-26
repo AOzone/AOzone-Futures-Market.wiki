@@ -1,4 +1,4 @@
-The Contract and Index Cards list all the relevant information about a particular futures contract or index.
+The Contract Card lists all the relevant information about a particular futures contract.
 
 ### Components
 * name
