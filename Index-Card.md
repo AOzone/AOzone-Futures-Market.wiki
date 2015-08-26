@@ -1,0 +1,13 @@
+The Index Card lists all relevant information about a particular index.
+
+### Components
+* name
+* call sign
+* avatar (do we need/want this, or is call sign enough?)
+* short description (50 words, plain text)
+* long description (250 words, rich text with images, links, embeds)
+* daily high
+* daily low
+* percent change from previous day close
+* chart of price history
+* volume
