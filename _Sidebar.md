@@ -14,7 +14,8 @@
 * [[Leader Board]]
 * [[Quotation Board]]
 * [[Order Book]]
-* [[Contract and Index Cards]]
+* [[Contract Card]]
+* [[Index Card]]
 * [[Contract and Index Charts]]
 
 ### Views
