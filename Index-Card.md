@@ -11,3 +11,4 @@ The Index Card lists all relevant information about a particular index.
 * percent change from previous day close
 * chart of price history
 * volume
+* list of futures cards
