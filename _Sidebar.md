@@ -26,6 +26,7 @@
 * [[Exhibition]]
 
 ### Information Architecture
+* [[Site Architecture]]
 * [[Market Engine]]
 * [[Are.na CMS]]
 * [[Middleware]]
