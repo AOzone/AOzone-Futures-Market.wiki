@@ -4,6 +4,7 @@
 * [[Cåin]]
 * [[Futures]]
 * [[Portfolios]]
+* [[Issuance and Delisting]]
 * [[Information Feed]]
 * [[Transactions and Triggers]]
 * [[Price Discovery]]
