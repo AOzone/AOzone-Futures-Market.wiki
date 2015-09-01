@@ -9,6 +9,7 @@
 * [[Transactions and Triggers]]
 * [[Price Discovery]]
 * [[Indicies]]
+* [[Funds]]
 * [[Incentives]]
 
 ### View Templates
