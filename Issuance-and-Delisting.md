@@ -1,0 +1,1 @@
+Over time, new futures will be issued on the market via consensus by the market architects. Futures that have either come to pass or are otherwise no longer relevant to the market may be delisted.
