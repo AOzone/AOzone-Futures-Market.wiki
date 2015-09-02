@@ -1,0 +1,5 @@
+The indices will be created by the market architects to illustrate and measure the market interest in complex investment strategies in our collective future. These bespoke conceptual constructs will be formulas that track the prices of selected futures contracts in weighted sums. Their objective is to use the underlying contract baskets to create a formula for illustrating market opinion around specific distributions of contemporary ideologies like libertarianism, techno-utopianism, artificial intelligence anxiety, surveillance vs. privacy tradeoffs, post-capitalist fervor, crypto-anarchism, Prometheanism, lifestying, neo-rationalism and neo-reactionaryism. Each index will be described in detail in an Index Prospectus.
+
+Unlike futures, indices likely won't generate a great deal of news directly. Rather, indices reveal whats below the surface by visualizing relationships between futures.
+
+Examples may include the Communal Luxury Index, the Californian Ideology Index, or the New Renaissance Index. They will be stored in the indices.json file.
