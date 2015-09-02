@@ -2,4 +2,4 @@ The indices will be created by the market architects to illustrate and measure t
 
 Unlike futures, indices likely won't generate a great deal of news directly. Rather, indices reveal whats below the surface by visualizing relationships between futures.
 
-Examples may include the Communal Luxury Index, the Californian Ideology Index, or the New Renaissance Index. They will be stored in the indices.json file.
+Examples may include the Communal Luxury Index, the Californian Ideology Index, or the New Renaissance Index. They will be stored in the [indices.json](https://github.com/AOzone/AOzone-Futures-Market/blob/master/lib/indices.json) file.
