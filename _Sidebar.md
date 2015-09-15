@@ -10,6 +10,7 @@
 * [[Price Discovery]]
 * [[Indicies]]
 * [[Funds]]
+* [[Trends]]
 * [[Incentives]]
 
 ### View Templates
