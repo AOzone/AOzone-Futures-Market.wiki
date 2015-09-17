@@ -1,14 +1,17 @@
 ### [[Home]]
 
-### Elements
+### Base Elements
 * [[Cåin]]
 * [[Futures]]
+* [[Issuance and Delisting]]
 * [[Portfolios]]
 * [[Signing Up]]
-* [[Issuance and Delisting]]
+* [[Advising]]
 * [[Information Feed]]
 * [[Transactions and Triggers]]
 * [[Price Discovery]]
+
+### [[Contributions]]
 * [[Indicies]]
 * [[Funds]]
 * [[Trend Monitors]]
