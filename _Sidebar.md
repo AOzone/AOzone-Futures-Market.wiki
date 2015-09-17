@@ -10,6 +10,7 @@
 * [[Advising]]
 * [[Information Feed]]
 * [[Transactions and Triggers]]
+* [[Notifications]]
 * [[Price Discovery]]
 
 ### [[Contributions]]
