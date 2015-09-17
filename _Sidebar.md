@@ -10,8 +10,8 @@
 * [[Price Discovery]]
 * [[Indicies]]
 * [[Funds]]
-* [[Trends]]
-* [[Incentives]]
+* [[Trend Compasses]]
+* [[Reward Badges]]
 
 ### View Templates
 * [[Leader Board]]
