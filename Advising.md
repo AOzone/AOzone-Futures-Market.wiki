@@ -1,0 +1,1 @@
+New users will be introduced to the market through a series of questions that will contextualize the futures and lead them to investment advice. All users can continue to access this mechanism at all times. Other advice will be given through the market commentary.
