@@ -43,4 +43,4 @@
 
 ### Public API
 
-### [[Contributors]]
+### [[Credits]]
