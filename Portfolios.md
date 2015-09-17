@@ -7,5 +7,5 @@ An investor's positions are all the futures they hold. Their total position is t
 ### Wallet
 Each time an investor sells a contract, the value adds to the balance in their wallet. They can use this balance to make new investments.
 
-### Balance
-An investor's balance is the sum of their position and their wallet.
+### Net Worth
+An investor's net worth is the sum of their position and their wallet.
