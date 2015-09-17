@@ -1,1 +1,1 @@
-Cåin (pron. "coin") is the internal currency of the _Åzone Futures Market_.
+Cåin (pron. "coin") is the internal currency of the _Åzone Futures Market_. New investors will be given start up cåin to begin investing. The currency is not exchangeable for goods outside of the market.
