@@ -1,0 +1,1 @@
+The market will provide users with regular notifications on major market events, such as rapid swings in futures, funds or indices, and explosions of volatility or trading volumes.
