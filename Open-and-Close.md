@@ -1,0 +1,1 @@
+The market will be open each day, including holidays, for 23 hours. The daily one hour close will allow for market maintenance and other adjustments.
