@@ -10,7 +10,7 @@
 * [[Price Discovery]]
 * [[Indicies]]
 * [[Funds]]
-* [[Trend Compasses]]
+* [[Trend Monitors]]
 * [[Reward Badges]]
 
 ### View Templates
