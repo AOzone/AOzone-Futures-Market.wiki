@@ -4,6 +4,7 @@
 * [[Cåin]]
 * [[Futures]]
 * [[Portfolios]]
+* [[Becoming an Investor]]
 * [[Issuance and Delisting]]
 * [[Information Feed]]
 * [[Transactions and Triggers]]
