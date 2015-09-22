@@ -1,1 +1,5 @@
-Indices answer the question: what type of future does the Åzone Futures Market project? Safe, equitable, doomed and free are the initial four indices that will track a specific basket of futures. The relative value of each index will provide a register of the direction in which we may be heading.
+Åzone indices answer the question: what type of future does the Åzone Futures Market project? These are simple states of social being, such as safe, equitable, doomed and free. 
+
+The value of each index is calculated by a weighted sum of the present values of selected futures. Index makers will define and name an index and then select those futures that they think should determine its value, applying scaling factors to each to determine their relative impact on the total value.
+
+An example financial index is the [S&P500](https://en.wikipedia.org/wiki/S%26P_500_Index), which attempts to reflect the value of the entire market with a weighted sum of the value of 500 large companies traded on the NYSE and NASDAQ exchanges. For instance, Apple stock accounts for almost 4% of the value of the S&P 500. You can see a visual breakdown of this index [here](https://finviz.com/map.ashx?t=sec).
