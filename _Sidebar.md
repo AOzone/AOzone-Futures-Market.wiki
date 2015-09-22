@@ -1,5 +1,5 @@
 ### [[Home]]
-* [[About Åzone]]
+* [[About]]
 * [[Background]]
 
 ### Base Elements
