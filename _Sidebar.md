@@ -1,5 +1,4 @@
 ### [[Home]]
-* [[About]]
 * [[Background]]
 
 ### Base Elements
