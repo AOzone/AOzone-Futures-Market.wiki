@@ -1,1 +1,0 @@
-Artists, architects, theorists, technologists and others will be invited to create bespoke digital badges to reward investors for specific achievements. The badge designers will also design the achievement, and will provide a rationale for why they think it is worthy of recognition.
