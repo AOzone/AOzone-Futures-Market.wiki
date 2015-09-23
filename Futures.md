@@ -1,1 +1,3 @@
 Åzone Futures are the possible effects of emergent technologies. They rely on the conviction that a vast array of new technologies are currently in the works that have radical implications for everyday life. Assembling a portfolio of these futures is a way of articulating the composition of a future world that is worth investing in.
+
+See the list of futures [here](https://github.com/AOzone/AOzone-Futures-Market/blob/master/lib/md/futures.md).
