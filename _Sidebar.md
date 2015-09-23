@@ -17,8 +17,8 @@
 ### [[Contributions]]
 * [[Indicies]]
 * [[Funds]]
-* [[Trend Monitors]]
-* [[Reward Badges]]
+* [[Trends]]
+* [[Rewards]]
 
 ### View Templates
 * [[Leader Board]]
