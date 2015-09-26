@@ -1,21 +1,16 @@
-In addition to the ranking of investors by the amount of capital they accrue through their investment strategies, the _Åzone Futures Market_ also wants to recognize and incentivize other behaviours. Artists, architects and designers will be invited to create rewards for achievements that they think should be recognized, based on the data that the market is able to monitor. Crashing a market, introducing the most valuable piece of information, focusing investment on a single future, moving a market or breaking gender bias are a few examples.
+Rewards architect the value system of the market. Rather than simply rewarding the maximization of profit through speculation, these alternative success metrics incentivize other behaviors by awarding prizes to investors who achieve specific objectives based on data the market is able to register. These objectives and the related prizes are designed by artists, architects and designers. Moving a market, introducing valuable information, providing liquidity, breaking gender, age or geographic bias, flooding a stock, reaching astronomical orders of leverage, or holding unorthodox positions are examples of the types of objectives that could be awarded.
 
-The contributors designing the rewards will also create bespoke digital prizes for the investors who achieve. These can take the form of images, videos, recorded sound, or any other digital object that can be presented to the investor. These prizes will remain secret until the first reward is achieved.
+### Award Page
 
-### Award Definition
-
-The award name, author and objective will be published on the site. This will also include a 150-200 word text and rich media (image, video, audio) description to explain the rationale and the objective itself. The prize will only be revealed to the winners.
-
+The award name, author, objective, and a 150-200 word text and rich media (image, video, audio) description to explain the rationale and the objective itself will be published. The prize will only be revealed to the winners. All winners will be listed publicly on the award page.
 
 ### Award Objectives
 
-Awards determine the value system of the market beyond simply tallying profits. They reflect value systems that are not encapsulated in the mathematics of wealth accumulation in order to articulate and reward other types of behavior. They can be constructed to engage with externalities, market manipulation, demographics, and general civility. They will be formulas that can be implemented in code using the variables available to the system. Connection to other APIs may also be possible.
-
+Awards determine the value system of the market beyond the simple mathematics of wealth accumulation in order to articulate and reward other types of behavior. They can be constructed to engage with externalities, market manipulation, demographics, and general civility. They take the form of algorithms that can be implemented in code using the variables available to the system. Connection to other APIs may also be possible.
 
 ### Prizes
 
 Prizes will be awarded to those investors who achieve the award objective. They will take the form of something that can be presented in digital form. This could be a static digital work–image, video, audio–that can be uniquely presented to the investor, a public or private correspondence, an algorithmically personalized missive, native alterations like a custom background image or avatar, or other inventive forms of recognition. The number of prizes can be unlimited or restricted to a finite number.
-
 
 ### Award Objective Variables
 
