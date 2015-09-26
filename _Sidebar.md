@@ -17,7 +17,6 @@
 ### [[Contributions]]
 * [[Indicies]]
 * [[Funds]]
-* [[Trends]]
 * [[Awards]]
 
 ### View Templates
