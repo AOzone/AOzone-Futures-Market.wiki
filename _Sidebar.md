@@ -18,7 +18,7 @@
 * [[Indicies]]
 * [[Funds]]
 * [[Trends]]
-* [[Rewards]]
+* [[Awards]]
 
 ### View Templates
 * [[Leader Board]]
