@@ -1,1 +1,0 @@
-Different investors look for different trends in the market to place their bets. The Åzone Futures Market will provide a series of trend monitors that can be used to follow different aspects of the market to use as investment aids by visualizing the current state of the market.
