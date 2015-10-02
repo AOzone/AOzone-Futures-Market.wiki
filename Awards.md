@@ -1,4 +1,4 @@
-Rewards architect the value system of the market. Rather than simply rewarding the maximization of profit through speculation, these alternative success metrics incentivize other behaviors by awarding prizes to investors who achieve specific objectives based on data the market is able to register. These objectives and the related prizes are designed by artists, architects and designers. Moving a market, introducing valuable information, providing liquidity, breaking gender, age or geographic bias, flooding a stock, reaching astronomical orders of leverage, or holding unorthodox positions are examples of the types of objectives that could be awarded.
+Awards provide the value system of the market. Rather than simply rewarding the maximization of profit through speculation, these alternative success metrics incentivize other behaviors by awarding prizes to investors who achieve specific objectives based on data the market is able to register. These objectives and the related prizes are designed by artists, architects and designers. Moving a market, introducing valuable information, providing liquidity, breaking gender, age or geographic bias, flooding a stock, reaching astronomical orders of leverage, or holding unorthodox positions are examples of the types of objectives that could be awarded.
 
 ### Award Page
 
@@ -16,7 +16,7 @@ Prizes will be awarded to those investors who achieve the award objective. They 
 
 The market will collect some light demographic information that can be used to construct award objectives:
 
-*  Gender (F, M, Other)
+*  Gender (F, M, Other, Prefer not to say)
 *  Birthdate
 *  Location (by IP)
 
