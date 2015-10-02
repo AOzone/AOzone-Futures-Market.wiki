@@ -1,1 +1,1 @@
-In order to keep the market healthy, it will require intervention from time to time. This may include splitting 
+In order to keep the market healthy, it will require intervention from time to time. This may include splitting, delisting or issuing a new future, or a change to the visualizations, pricing algorithm, or other key moves that change the architecture of the market and how it functions. 
