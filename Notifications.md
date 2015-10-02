@@ -1,1 +1,1 @@
-The market will provide users with regular notifications on major market events, such as rapid swings in futures, funds or indices, and explosions of volatility or trading volumes.
+The market will provide investors with daily notifications at market open and close to let them know how many cåin they received from trading rewards as well as their daily gain/loss, and any announcements related to the trading day.
