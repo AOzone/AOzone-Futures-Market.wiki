@@ -1,4 +1,6 @@
 ### [[Home]]
+* [[Timeline]]
+* [[Sitemap]]
 
 ### Base Elements
 * [[Cåin]]
