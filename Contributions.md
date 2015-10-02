@@ -1,1 +1,1 @@
-Artists, architects, designs, technologists, writers, scholars and others will be invited to contribute to various aspects of the market, treating the market itself as an exhibition.
+Artists, architects, designs, technologists, writers, scholars and others will be invited to contribute to various aspects of the market, treating the market itself as an exhibition by opening up its architecture to intervention.
