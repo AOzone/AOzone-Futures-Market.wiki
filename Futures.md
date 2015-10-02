@@ -1,3 +1,3 @@
-Åzone Futures are those that threaten to categorically alter human life as the result of emerging technologies that have implications for intelligence, governance, health, work and other aspects of subjectivity. Investing in a portfolio of these futures is a way of taking a position on a future way of life.
+Åzone Futures are those that threaten to categorically alter human life as the result of emerging technologies that have implications for intelligence, governance, health, work and other critical aspects of subjectivity. Investing in a portfolio of these futures is a way of taking a position on a future way of life.
 
 See the preliminary list of futures [here](https://github.com/AOzone/AOzone-Futures-Market/blob/master/lib/md/futures.md).
