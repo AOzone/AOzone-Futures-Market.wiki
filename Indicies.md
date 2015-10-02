@@ -1,5 +1,1 @@
-Åzone indices answer the question: what type of future does the Åzone Futures Market project? These are simple states of social being, such as safe, equitable, doomed and free. 
-
-The value of each index is calculated by a weighted sum of the present values of selected futures. Index makers will define and name an index and then select those futures that they think should determine its value, applying scaling factors to each to determine their relative impact on the total value.
-
-An example financial index is the [S&P500](https://en.wikipedia.org/wiki/S%26P_500_Index), which attempts to reflect the value of the entire market with a weighted sum of the value of 500 large companies traded on the NYSE and NASDAQ exchanges. For instance, Apple stock accounts for almost 4% of the value of the S&P 500. You can see a visual breakdown of this index [here](https://finviz.com/map.ashx?t=sec).
+Åzone indices answer the question: what type of future does the Åzone Futures Market project? Their visualization takes inspiration from weather patterns, the historical source of forecasting, by creating two-dimensional fields in which each of the futures are uniquely placed. The daily gain/loss and market capitalization (ie. total value) of each future will determine the shape and color of the resulting image.
