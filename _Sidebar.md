@@ -13,6 +13,7 @@
 * [[Trading Fees and Rewards]]
 * [[News]]
 * [[Notifications]]
+* [[Market Manipulation]]
 * [[Market Commentary]]
 
 ### [[Contributions]]
