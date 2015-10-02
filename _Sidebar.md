@@ -9,8 +9,8 @@
 * [[Portfolios]]
 * [[Signing Up]]
 * [[Advising]]
-* [[Information Feed]]
-* [[Transactions and Triggers]]
+* [[Trading Fees and Rewards]]
+* [[News]]
 * [[Notifications]]
 * [[Price Discovery]]
 
