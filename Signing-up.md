@@ -1,1 +1,1 @@
-New users will receive a random basket of futures that total roughly 10,000Å. They can then sell off the futures they don't want to hold in order to buy others. All gains beyond this starting capital will be made by playing the market.
+New users will receive 10,000Å to invest. They will only be allowed to buy and sell futures until they reach a total net worth of 15,000Å, at which point they will be considered advanced investors and they will be able to short (ie. bet against the price of a future, which has a potentially unlimited risk and could drive them into debt).
