@@ -1,1 +1,1 @@
-A bespoke pricing algorithm will be used to set the futures prices. It will ensure absolute liquidity by taking all trades, buy and sell.
+A bespoke pricing algorithm will be used to set the futures prices and thereby create a realistic market. It will ensure full liquidity by taking all trades so that all attempts to buy, sell and short are met immediately.
