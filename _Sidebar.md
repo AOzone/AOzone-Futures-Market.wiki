@@ -4,6 +4,7 @@
 ### Base Elements
 * [[Cåin]]
 * [[Futures]]
+* [[Price Discovery]]
 * [[Open and Close]]
 * [[Issuance and Delisting]]
 * [[Portfolios]]
@@ -12,7 +13,7 @@
 * [[Trading Fees and Rewards]]
 * [[News]]
 * [[Notifications]]
-* [[Price Discovery]]
+* [[Market Commentary]]
 
 ### [[Contributions]]
 * [[Indicies]]
