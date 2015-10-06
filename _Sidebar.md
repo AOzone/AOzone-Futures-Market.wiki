@@ -20,7 +20,7 @@
 ### [[Contributions]]
 * [[Indicies]]
 * [[Funds]]
-* [[Awards]]
+* [[Incentives]]
 
 ### View Templates
 * [[Leader Board]]
