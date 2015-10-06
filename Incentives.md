@@ -1,4 +1,6 @@
-Awards provide the value system of the market. Rather than simply rewarding the maximization of profit through speculation, these alternative success metrics incentivize other behaviors by awarding prizes to investors who achieve specific objectives based on data the market is able to register. These objectives and the related prizes are designed by artists, architects and designers. Moving a market, introducing valuable information, providing liquidity, breaking gender, age or geographic bias, flooding a stock, reaching astronomical orders of leverage, or holding unorthodox positions are examples of the types of objectives that could be awarded.
+Rather than simply rewarding the maximization of profit through speculation, alternative incentives will be introduced to steer investor behavior towards other objectives. Visual artists have been invited to invent methods of incentivization by either creating well-defined objectives with rewards for achievement ("awards"), or by hacking the architecture of the market. 
+
+Moving or crashing a market, introducing valuable information, breaking gender, age or geographic bias, flooding a stock, reaching astronomical orders of leverage, or holding unorthodox positions are examples of the types of objectives that could be incentivized.
 
 ### Award Page
 
