@@ -5,3 +5,4 @@ Add your name and Github username to the list below if you wish to join the sess
 * Dan Taeyoung (@provolot)
 * Sam Hart (@hxrts)
 * Andrew Lee (@vndrewlee)
+* Noreen Whysel (@nwhysel)
