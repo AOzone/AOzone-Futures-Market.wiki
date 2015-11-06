@@ -4,3 +4,4 @@ Add your name and Github username to the list below if you wish to join the sess
 * Troy Conrad Therrien (@troyth)
 * Dan Taeyoung (@provolot)
 * Sam Hart (@hxrts)
+* Andrew Lee (@vndrewlee)
